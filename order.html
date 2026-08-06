@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <title>Order Product</title>
+    <link rel="stylesheet" href="order.css">
+</head>
+<body>
+
+     <!-- menu -->
+
+    <nav>
+
+        <h2 class="logo">Sajha Bazar</h2>
+
+        <ul>
+            <li><a href="hey.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html" class="signup-btn">Sign up</a></li>
+        </ul>
+
+    </nav>
+
+
+    <div class="order-form">
+
+        <h1>Place Your Order</h1>
+
+        <form id="orderForm">
+
+            <input type="text"
+            id="name"
+            placeholder="Customer Name">
+
+            <input type="text"
+            id="product"
+            placeholder="Product Name">
+
+            <input type="number"
+            id="quantity"
+            placeholder="Quantity (kg)">
+
+            <input type="text"
+            id="address"
+            placeholder="Delivery Address">
+
+            <input type="tel"
+            id="phone"
+            placeholder="Phone Number">
+
+            <button type="submit">
+                Place Order
+            </button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </div>
+
+    <script src="order.js"></script>
+
+</body>
+</html>

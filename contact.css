@@ -1,0 +1,240 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial;
+
+    background-image: url("https://blog.agribazaar.com/wp-content/uploads/2023/12/smart-farmer-1.jpg");
+
+
+    background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+min-height: 100vh;
+}
+
+nav{
+    background-color: green;
+    color: rgb(81, 76, 76);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 40px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li{
+    margin-left: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover{
+    color: rgb(15, 15, 14);
+}
+
+/*login-btn*/
+.login-btn{
+    background-color: rgb(59, 59, 57);
+    color: white !important;
+    padding: 10px 25px;
+    border-radius: 30px;
+}
+
+.login-btn:hover{
+    background-color: rgb(7, 8, 7);
+    color: white;
+}
+
+
+/* contact */
+
+.contact{
+
+    width:90%;
+
+    max-width:450px;
+
+    background:white;
+
+    box-shadow:0 0 10px black;
+
+    margin:30px auto;
+
+    padding:30px;
+
+    border-radius:10px;
+
+}
+
+.contact h1{
+    text-align: center;
+
+    margin-bottom: 20px;
+
+    color: green;
+}
+
+
+/* form */
+
+.contact form{
+    display: flex;
+
+    flex-direction: column;
+}
+
+.contact input,
+.contact textarea{
+    padding: 12px;
+
+    margin-top: 15px;
+
+    border: 1px solid gray;
+
+    outline: none;
+}
+
+.contact textarea{
+    height: 120px;
+
+    resize: none;
+}
+
+
+/* button */
+
+.contact button{
+    margin-top: 20px;
+
+    padding: 12px;
+
+    border: none;
+
+    background-color: green;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+.contact button:hover{
+    background-color: darkgreen;
+}
+
+
+/* address */
+
+.address{
+
+    margin-top: 30px;
+
+    text-align: center;
+}
+
+.address h2{
+    margin-bottom: 15px;
+
+    color: rgb(14, 14, 14);
+}
+
+.address p{
+    margin-top: 8px;
+} 
+
+/* ========================= */
+/* Responsive Design */
+/* ========================= */
+
+@media screen and (max-width:768px){
+
+    nav{
+
+        flex-direction:column;
+
+        padding:20px;
+
+    }
+
+    .logo{
+
+        margin-bottom:15px;
+
+        color:white;
+
+    }
+
+    nav ul{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:15px;
+
+    }
+
+    nav ul li{
+
+        margin-left:0;
+
+    }
+
+    .contact{
+
+        width:95%;
+
+        padding:20px;
+
+    }
+
+    .contact h1{
+
+        font-size:30px;
+
+    }
+
+    .contact input,
+    .contact textarea,
+    .contact button{
+
+        font-size:16px;
+
+    }
+
+}
+
+@media screen and (max-width:480px){
+
+    .contact{
+
+        padding:15px;
+
+    }
+
+    .contact h1{
+
+        font-size:26px;
+
+    }
+
+    .address h2{
+
+        font-size:22px;
+
+    }
+
+}

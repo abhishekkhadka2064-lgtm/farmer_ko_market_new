@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login</title>
+
+    <link rel="stylesheet" href="login.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <h2 class="logo">Sajha Bazar</h2>
+
+        <ul>
+
+            <li><a href="hey.html">Home</a></li>
+
+            <li><a href="products.html">Products</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Background -->
+
+    <div class="background">
+
+        <div class="circle circle1"></div>
+
+        <div class="circle circle2"></div>
+
+    </div>
+
+    <!-- Login -->
+
+    <section class="login-container">
+
+        <div class="login-box">
+
+            <h1>Welcome Back</h1>
+
+            <p>Login to continue shopping fresh products.</p>
+
+            <input
+            type="email"
+            id="email"
+            placeholder="Enter Email">
+
+            <input
+            type="password"
+            id="password"
+            placeholder="Enter Password">
+
+            <button
+            type="button"
+            onclick="loginUser()">
+
+                Login
+
+            </button>
+
+            <p id="error"></p>
+
+        </div>
+
+    </section>
+
+    <script src="login.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<nav>
+
+    <h2>Sajha Bazar Dashboard</h2>
+    <ul>
+        <li><a href="hey.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="farmer.html">Farmer</a></li>
+    </ul>
+
+    <button onclick="logout()">Logout</button>
+
+</nav>
+
+<div class="welcome">
+
+    <h1>Welcome To Sajha Bazar</h1>
+
+    <p>Manage products, farmers and customer orders.</p>
+
+</div>
+
+<!-- Statistics Row -->
+
+<section class="dashboard-cards">
+
+    <div class="card">
+
+        <h1>120</h1>
+
+        <p>Total Products</p>
+
+    </div>
+
+    <div class="card">
+
+        <h1>3</h1>
+
+        <p>Farmers</p>
+
+    </div>
+
+    <div class="card">
+
+        <h1>100</h1>
+
+        <p>Customers</p>
+
+    </div>
+
+    <div class="card">
+
+        <h1>85</h1>
+
+        <p>Orders</p>
+
+    </div>
+
+</section>
+
+<!-- Recent Orders -->
+
+<section class="orders">
+
+    <h2>Recent Orders</h2>
+
+    <table>
+
+        <tr>
+            <th>Customer</th>
+            <th>Product</th>
+            <th>Quantity</th>
+        </tr>
+
+        <tr>
+            <td>Ramesh</td>
+            <td>Tomato</td>
+            <td>5 Kg</td>
+        </tr>
+
+        <tr>
+            <td>Sita</td>
+            <td>Apple</td>
+            <td>3 Kg</td>
+        </tr>
+
+        <tr>
+            <td>Hari</td>
+            <td>Milk</td>
+            <td>2 Litres</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- Market Trends -->
+
+<section class="trends">
+
+    <h2>Market Trends</h2>
+
+    <p>🔥 Tomato demand is high.</p>
+
+    <p>📈 Apple prices increased by 10%.</p>
+
+    <p>🥛 Milk supply remains stable.</p>
+
+</section>
+
+<section class="trending">
+
+    <h2>🔥 Most Trending Products</h2>
+
+    <div class="trend-container">
+
+        <div class="trend-card">
+
+            <h3>🍎 Fruits</h3>
+
+            <p>Apple</p>
+            <p>Banana</p>
+            <p>Mango</p>
+
+        </div>
+
+        <div class="trend-card">
+
+            <h3>🥬 Vegetables</h3>
+
+            <p>Tomato</p>
+            <p>Potato</p>
+            <p>Cabbage</p>
+
+        </div>
+
+        <div class="trend-card">
+
+            <h3>🥩 Meat</h3>
+
+            <p>Chicken</p>
+            <p>Mutton</p>
+            <p>Buff Meat</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+
+function logout(){
+
+    localStorage.removeItem("loggedIn");
+
+    window.location.href="login.html";
+
+}
+
+</script>
+
+</body>
+</html>
